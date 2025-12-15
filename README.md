@@ -1,16 +1,12 @@
-## Hi there 👋
+I'm ananya, a data science student
+this is my fresh start where i'll be uploading some smaller projects and experiments
+everything i would work on would be completely from scratch
 
-<!--
-**ananya0012/ananya0012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+tools:
+- python,r studio
+- sql
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+about me:
+- Driven by curiosity and a love for adventure.
+- Always learning, always growing.
+- Writing is how I share my thoughts with the world.
